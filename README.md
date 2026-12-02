@@ -809,6 +809,8 @@ runtests('tests')
 How the project was built step by step, with what went wrong at each step, is
 in **[ROADMAP.md](ROADMAP.md)**.
 
+**Status:** complete as a self-contained study: all steps and five extensions are done and tested. The open items in the roadmap are possible extensions, not unfinished work.
+
 ## References
 
 1. Wikipedia, *SpaceX Merlin*: Merlin 1D sea-level thrust, throttle range and
